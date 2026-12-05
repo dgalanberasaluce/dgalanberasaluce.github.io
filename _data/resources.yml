@@ -197,3 +197,8 @@
   desc: "Database replication"
   date: "2026-11-20"
   scope: "databases"
+
+- url: "https://internals-for-interns.com/posts/linux-kernel-startup/"
+  desc: "Understanding the Linux Kernel"
+  date: "2026-05-11"
+  scope: "linux"
