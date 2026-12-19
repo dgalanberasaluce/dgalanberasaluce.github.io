@@ -202,3 +202,7 @@
   desc: "Understanding the Linux Kernel"
   date: "2026-05-11"
   scope: "linux"
+
+- url: "https://aosabook.org/en/"
+  desc: "The architecture of Open Source Applications"
+  date: "1970-01-01"
